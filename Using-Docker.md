@@ -15,4 +15,4 @@ There are containers for:
 
 We docker-compose CLI plus docker-compose.yml file for storing the definitions of the containers; how they linked; ports that are opened; dependencies, etc.
 
-We have used a Makefile to wrap up the commands to get going using Docker. To start the connector, please follow docs found here: https://github.com/Open-IoT-Service-Platform/open-iot-connector#creating-the-iot-connector
+We have used a Makefile to wrap up the commands to get going using Docker. To start the connector, please follow docs found here: https://github.com/Open-IoT-Service-Platform/platform-launcher#creating-the-iot-connector
