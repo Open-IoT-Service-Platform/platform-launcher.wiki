@@ -11,5 +11,8 @@
   * [[Using Docker]]
 * [[Authentication and Authorization]]
 * [[Rest API]]
-* [[SSL Certificates]]
+* Configuration
+  * [[SSL Certificates]]
+  * [[SMTP]]
+  * Create Accounts
 * [Build](https://github.com/emea-ssg-drd/open-iot-connector#creating-the-iot-connector)
