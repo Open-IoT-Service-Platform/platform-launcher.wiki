@@ -1,9 +1,9 @@
 To request accounts and invite people, an SMTP service has to be set up.
 The configuration is done in the `setup-environment.sh` which is copied from `setup-environment.example.sh` in the initial `make` run.
 An example section looks like
-`
 
-"smtp": [
+```"smtp": [ 
+
    {
     "credentials": {
      "host": "auth.smtp.1and1.co.uk",
@@ -16,5 +16,5 @@ An example section looks like
     "name": "mysmtp"
    }
   ]
-`
-To use your own SMTP service, you have to change the `host`,`port`, `protocol`, `username` and `password` as retrieved from your CSP.
+```
+To use your own SMTP service, you have to fill the `host`,`port`, `protocol`, `username` and `password` field with the values retrieved from your CSP.
