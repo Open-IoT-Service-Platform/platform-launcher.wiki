@@ -14,5 +14,5 @@
 * Configuration
   * [[SSL Certificates]]
   * [[SMTP]]
-  * Create Accounts
+  * [[Create Accounts]]
 * [Build](https://github.com/emea-ssg-drd/open-iot-connector#creating-the-iot-connector)
