@@ -14,5 +14,6 @@
 * Configuration
   * [[SSL Certificates]]
   * [[SMTP]]
+  * [[Rate Limit]]
   * [[Add users to the platform]]
 * [Build](https://github.com/emea-ssg-drd/open-iot-connector#creating-the-iot-connector)
