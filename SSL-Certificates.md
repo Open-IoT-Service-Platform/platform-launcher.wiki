@@ -4,8 +4,8 @@ SSL certificates will be supported in develop and master branch soon. Currently 
 
 To install your own certificates you have to do the following:
 * Build the full system first by `make`
-* Copy your keys data/keys/ssl directory
+* Copy your keys to data/keys/ssl directory
 * Edit the config file of **Nginx** to insert your server name (as stated in cert). The config is found in `oisp-frontent/public-interface/nginx/default.conf`
-* Remove the **Nginx** container and image by `docker rm platformlauncher_nginx_1` and `docker rmi platformlauncher_nginx
+* Remove the **Nginx** container and image by `docker rm oisp_nginx_1` and `docker rmi oisp/nginx:{version}'
 * Make **Nginx** container again by typing `make`
 * The service should listen on 443 and 80 and now using your cert for HTTPS connections.
