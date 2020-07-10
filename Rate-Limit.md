@@ -6,6 +6,6 @@ This limits the requests per route, account and hour.
 This value is overridden if a route specific rate is given in `oisp-frontend/lib/security/config/routes.config.js`.
 Note that default values are provided for some of the endpoints.
 
-The platform needs to be restarted for changes to take effect.
+The frontend container/deployment needs to be updated for changes to take effect.
 
 The rate limiter can also be switched off for debugging purposes adding the argument `--disable-rate-limits` in the frontend deployment at `kubernetes/templates/frontend.yaml`.
