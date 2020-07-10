@@ -8,4 +8,4 @@ Note that default values are provided for some of the endpoints.
 
 The platform needs to be restarted for changes to take effect.
 
-The rate limiter can also be switched off for debugging purposes adding the argument `--disable-rate-limits` in the frontend deployment at `kubernetes/templates/frontend.yaml`
+The rate limiter can also be switched off for debugging purposes adding the argument `--disable-rate-limits` in the frontend deployment at `kubernetes/templates/frontend.yaml`.
